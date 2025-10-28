@@ -1,0 +1,89 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,604230.3816520644,771634.408135419,475092.0407068916
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,615373.8298943337,783494.0139163926,487445.0705365386
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,627888.0202802634,793143.9463231436,502325.3420174298
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,639597.8792123955,800187.9687009414,517268.3696232869
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,648309.2975680258,807835.9865164941,528816.852065902
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,651822.1647829134,807916.736585402,534120.2731834555
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,650442.0508016908,807859.0898541998,537071.3737829245
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,646700.544733008,802684.9639098987,532256.3169501178
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,641751.5846861532,794666.5248198143,528949.5169167136
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,636689.123534629,789284.8214755997,523575.463998776
+5,Prevalence,20,Viet Nam,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,632623.7333398781,772091.8047320589,519311.2326593711
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,550144.1926538029,672423.568473004,450489.76199234487
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,521510.8402643946,631754.4375743774,429058.97830840456
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,505760.1151986903,613912.291382379,417248.57075705245
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,501460.64144214906,607676.8118182583,413160.3425573729
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,497526.8579143578,604261.7901938267,409248.7298611953
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,493266.3784747101,600594.7975596382,404939.163693958
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,487867.06365485326,591959.5834513374,403198.68523352337
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,481666.0619314748,582112.950423173,400134.4070796257
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,475203.2213911344,571010.0781438871,394457.8775546567
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,469200.7683136951,562768.0318950327,388052.0673168148
+5,Prevalence,18,Thailand,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,462883.8269105919,558258.7526049274,385266.9384780888
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,3890.972772430928,5107.139243550147,3101.1222473438247
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,3952.747761194092,5179.091616270955,3155.774076361223
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,4009.519436428303,5244.583388213375,3203.588749355137
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,4060.6266078995736,5306.227447325336,3242.357121112926
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,4108.509439670584,5365.775609813292,3280.05925693745
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,4154.110077355627,5420.386118617079,3325.328265451686
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,4196.454900926227,5453.6913241349175,3353.000611196748
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,4233.477671799301,5482.296018963242,3379.2321465103923
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,4263.275738929574,5508.547970674066,3408.051295494165
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,4287.96814176471,5528.283910381442,3431.8820403115456
+5,Prevalence,66,Brunei Darussalam,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,4301.10982053034,5580.509809783858,3475.578269349058
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,311287.2674548492,394351.8343979384,243366.5220398128
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,312749.2930176234,395306.88846057525,244737.610330292
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,314450.96866931685,397107.4287221189,246248.34562283923
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,316392.48816718115,399170.86488345545,246863.9099537864
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,318542.4843700401,402445.0354223634,246952.8849739416
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,320861.38580662245,406315.0338180378,248682.39535454824
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,322971.0547436204,408521.4440141179,249745.6061649869
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,324793.96145192045,411475.4741078703,252125.333072369
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,326741.8267356436,414838.3848278936,255022.86751703077
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,329233.19751800894,418040.5889518814,256580.915710468
+5,Prevalence,15,Myanmar,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,323767.2016490853,419406.7915085867,247651.2876990615
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,534524.3244069079,670169.5266375459,426553.5203790795
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,545058.89721257,682967.2044518231,434735.8331209951
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,555287.38085857,695445.3415345026,442609.940700063
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,565367.8771247442,707757.8841515955,450314.2470362504
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,575331.4012838372,719926.3182555625,457919.6618275375
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,585232.2612142017,731997.9446463378,465522.2150159506
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,594262.6297848076,743362.3000468237,473375.9736638116
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,602060.2734983485,753278.9229585303,480381.52564104
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,609396.8489240701,762573.6299794381,487051.1675842904
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,617303.1442257649,772434.0707735294,493675.105941475
+5,Prevalence,16,Philippines,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,626886.8554976821,783591.1048130745,501211.3180450392
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,1120132.2038449014,1398121.6358545937,895983.7988146663
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,1132854.2716312488,1411851.9391179176,905849.9964839292
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,1146147.7188410603,1427661.393720403,915547.715235966
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,1159871.3564697609,1444207.319987908,925137.8597436434
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,1174130.6968348066,1461688.411907616,936150.839680325
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,1189182.1438357905,1480850.24935894,947877.3821392872
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,1217144.7833886894,1517837.9153921888,968645.9046750772
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,1260787.7527756093,1578012.9428672013,1005761.8008682784
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,1305747.27429521,1644585.2572348174,1042493.4456771836
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,1337214.5480706922,1690796.545606813,1069829.8078773413
+5,Prevalence,11,Indonesia,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,1358188.556354537,1714906.6590644373,1095610.233333666
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,159481.36608410167,197021.20675623056,130917.76835785215
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,162199.76306088944,199742.0465118361,133280.4067029549
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,164743.0429889572,202316.4958383204,135297.27630434232
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,167079.2736551554,204590.16638609287,136866.64146534563
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,169179.17912326715,207070.18577718927,138137.15553520972
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,171013.82976633072,208937.83075335008,139628.78964657165
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,172310.99254852935,210077.99189561955,141206.04325403483
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,173029.734237015,210330.46299460012,142224.59996933083
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,173507.35848398643,211064.74389637576,142826.84834180257
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,174124.85593968595,211356.9749339089,143503.78139681712
+5,Prevalence,13,Malaysia,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,175246.88239918734,212997.51067140143,146014.7134834482
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2010,76257.13405603856,97207.30902374307,60366.91443356813
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2011,77844.63063757602,99035.75438083628,61925.31895282162
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2012,79275.43318908913,100088.75500239036,63227.022563088816
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2013,80542.77380208767,101320.16737676284,64435.3847899126
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2014,81659.20177375691,103224.54308041243,65700.99506756262
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2015,82621.1487320175,104429.04961591453,66619.56976194322
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2016,83364.80994382291,105297.89878057534,67121.88221244971
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2017,83882.99673689275,105826.87438747304,67408.36844384522
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2018,84419.52624460291,106278.06986505196,67683.01282089899
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2019,85104.63685737913,106894.5884192361,68085.93489416558
+5,Prevalence,10,Cambodia,3,Both,22,All ages,561,Drug use disorders,1,Number,2020,85863.4353336381,107878.71154138012,68767.8801929327

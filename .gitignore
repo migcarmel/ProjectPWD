@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+*.pyo
+*.pyd
+*.so
+.build/
+.python-version
+.venv/
+venv/
+ENV/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_convert/
+# Large notebook output caches (if used by tools)
+.ipynb_cache/
+
+# Environments
+.env
+.env.*
+.conda/
+
+# VSCode / Editors
+.vscode/
+*.code-workspace
+
+# Data/cache
+*.sqlite3
+*.db
+*.db-journal
+*.log
+logs/
+.cache/
+
+# OS archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Node (if any)
+node_modules/
+
